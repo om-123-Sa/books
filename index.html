@@ -1,0 +1,772 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><title>منصة كتب مستعملة</title><style>
+:root{--bg:#f4f5ef;--paper:#fff;--ink:#20382e;--muted:#68796e;--line:#dfe6de;--accent:#176b4c;--accent2:#e8b96f;--soft:#e8f1e8;--shadow:0 10px 30px #24452a0b}*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif;line-height:1.65}body.dark{--bg:#101c17;--paper:#192a22;--ink:#e7efe7;--muted:#a7b9ad;--line:#34493d;--accent:#79d2a6;--accent2:#e8b96f;--soft:#263e31;--shadow:none}button,input,select,textarea{font:inherit}button{cursor:pointer}button:disabled{opacity:.45;cursor:not-allowed}button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #d8a34b;outline-offset:2px}a{color:var(--accent)}.wrap{width:min(1180px,92%);margin:auto}.bar{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:8}.nav{display:flex;align-items:center;gap:12px;min-height:74px;flex-wrap:wrap;padding:10px 0}.brand{display:flex;gap:10px;align-items:center;font-size:28px;font-weight:900;letter-spacing:-1px;background:none;border:0;color:var(--ink);padding:0}.logo{display:grid;place-items:center;width:44px;height:44px;background:#176b4c;color:#fff;border-radius:13px;font-size:25px}.navlinks{display:flex;gap:5px;flex:1;flex-wrap:wrap}.navlinks button,.ghost{background:transparent;border:1px solid transparent;color:var(--ink);padding:8px 11px;border-radius:9px}.navlinks button:hover,.ghost:hover{background:var(--soft)}.actions{display:flex;align-items:center;gap:6px;flex-wrap:wrap}.btn{border:1px solid var(--line);border-radius:10px;background:var(--paper);color:var(--ink);padding:10px 15px;font-weight:bold;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;gap:5px}.primary{background:#176b4c;color:#fff;border-color:#176b4c}.gold{background:#e8b96f;color:#26372a;border-color:#e8b96f}.danger{color:#ba4747}.small{padding:6px 10px;font-size:13px}.hero{margin:28px auto 0;position:relative;overflow:hidden;background:#174a37;color:#fff;border-radius:24px;padding:45px 44px;display:grid;grid-template-columns:1.3fr .7fr;align-items:center;gap:20px;min-height:310px}.hero:before{content:'';position:absolute;width:380px;height:380px;border:1px solid #ffffff21;border-radius:50%;inset-inline-end:-90px;top:-140px;box-shadow:0 0 0 45px #ffffff08,0 0 0 90px #ffffff06;pointer-events:none}.hero h1{font-size:clamp(30px,4.5vw,52px);line-height:1.3;margin:10px 0 12px}.hero p{color:#d4e8d8;max-width:560px;margin:0 0 22px}.eyebrow{font-size:13px;color:#f4d39d;font-weight:bold;letter-spacing:.3px}.search{display:flex;gap:8px;background:#fff;padding:6px;border-radius:12px;max-width:630px}.search input{flex:1;min-width:0;border:0;background:#fff;color:#20382e;padding:10px;outline:none}.art{display:flex;align-items:center;justify-content:center;min-height:200px;position:relative}.art svg{width:100%;max-width:310px;height:auto}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0 32px}.stat{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:15px 18px;box-shadow:var(--shadow)}.stat strong{display:block;font-size:26px;color:var(--accent)}.muted,.stat span{color:var(--muted);font-size:13px}.sectionhead{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:22px 0 14px}.sectionhead h2{margin:0;font-size:24px}.filters{padding:17px;background:var(--paper);border:1px solid var(--line);border-radius:15px;margin-bottom:18px}.tabs{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:13px}.chip{border:1px solid var(--line);background:var(--paper);color:var(--ink);padding:7px 14px;border-radius:999px;font-size:14px}.chip.active{background:#176b4c;color:#fff;border-color:#176b4c}.filtergrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}input,select,textarea{width:100%;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:9px;padding:9px 11px}textarea{resize:vertical;min-height:85px}label{display:block;font-size:13px;font-weight:bold;margin-bottom:5px}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.card{background:var(--paper);border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;min-width:0}.cover{height:188px;position:relative;background:var(--soft);display:grid;place-items:center;overflow:hidden;cursor:pointer}.cover img{width:100%;height:100%;object-fit:contain;position:absolute}.cover .mock{width:112px;height:150px;display:flex;flex-direction:column;justify-content:space-between;padding:15px 12px;color:#fff;box-shadow:8px 10px 18px #0003;border-radius:4px 9px 9px 4px;border-inline-start:6px solid #0003;text-align:center;font-size:15px;font-weight:bold;line-height:1.45;transform:rotate(-3deg)}.mock span{font-size:11px;font-weight:normal;opacity:.9}.heart{position:absolute;top:10px;inset-inline-end:10px;background:#fff;border:0;border-radius:50%;width:35px;height:35px;color:#28523f;font-size:21px;z-index:1}.heart.on{color:#c24159}.cardbody{padding:14px;display:flex;flex-direction:column;gap:6px;flex:1}.cardbody h3{font-size:17px;margin:2px 0;overflow-wrap:anywhere}.meta{font-size:12px;color:var(--muted);overflow-wrap:anywhere}.badge{display:inline-block;padding:3px 9px;border-radius:99px;font-size:11px;background:var(--soft);color:var(--accent);font-weight:bold;align-self:flex-start}.badge.exchange{background:#e6effc;color:#315c9f}.badge.donate{background:#faebd1;color:#78551d}.badge.closed{background:#eeeeee;color:#555}.price{font-weight:bold;font-size:19px;color:var(--accent);margin-top:auto}.cardbuttons{display:flex;gap:6px;margin-top:6px}.cardbuttons>*{flex:1}.empty{padding:40px;text-align:center;border:1px dashed var(--line);border-radius:15px;background:var(--paper);grid-column:1/-1;color:var(--muted)}.panel{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:20px;margin:12px 0}.panel h3{margin:0 0 10px}.rowitem{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:10px;justify-content:space-between;align-items:center;flex-wrap:wrap}.rowitem:last-child{border-bottom:0}.rowitem p{margin:2px 0;overflow-wrap:anywhere}.stack{display:grid;gap:10px}.formgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.full{grid-column:1/-1}.notice{background:var(--soft);padding:11px 14px;border-radius:10px;font-size:13px;margin:12px 0}.footer{border-top:1px solid var(--line);margin-top:45px;padding:25px 0;color:var(--muted);font-size:13px}.footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}dialog{color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:17px;width:min(590px,94vw);max-height:90vh;overflow:auto;padding:0;box-shadow:0 25px 90px #0005}dialog::backdrop{background:#071a14aa;backdrop-filter:blur(2px)}.modalhead{display:flex;justify-content:space-between;align-items:center;padding:17px 22px;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--paper);z-index:2}.modalhead h2{font-size:20px;margin:0}.modalbody{padding:20px 22px}.close{border:0;background:var(--soft);color:var(--ink);border-radius:50%;width:34px;height:34px;font-size:23px}.toast{position:fixed;bottom:18px;inset-inline-start:18px;z-index:50;background:#173d2e;color:white;padding:12px 18px;border-radius:11px;max-width:90%;box-shadow:0 5px 20px #0003}.hide,[hidden]{display:none!important}.qr{background:white;padding:14px;width:fit-content;margin:12px auto;max-width:100%}.qr svg{display:block;width:min(245px,65vw);height:auto}.stars{color:#be8b34}.subgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.inline{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.inline>*{width:auto}.detailcover{height:180px;border-radius:10px;margin-bottom:12px}.certificate{text-align:center;border:3px double #b78c4e;padding:25px;background:#fffcf2;color:#234337}.certificate h2{color:#176b4c}.nowrap{white-space:nowrap}@media(max-width:900px){.cards{grid-template-columns:repeat(3,minmax(0,1fr))}.navlinks{order:3;flex-basis:100%}.filtergrid{grid-template-columns:repeat(3,1fr)}.hero{padding:30px}.stats{grid-template-columns:repeat(2,1fr)}}@media(max-width:620px){.hero{grid-template-columns:1fr;padding:24px 19px}.art{display:none}.cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cover{height:155px}.cardbody{padding:10px}.cardbuttons{flex-wrap:wrap}.filtergrid{grid-template-columns:repeat(2,1fr)}.formgrid,.subgrid{grid-template-columns:1fr}.full{grid-column:auto}.nav{gap:7px}.brand{font-size:23px}.navlinks{overflow:auto;flex-wrap:nowrap}.navlinks button{white-space:nowrap}.actions{margin-inline-start:auto}.sectionhead h2{font-size:20px}}@media(max-width:350px){.cards{grid-template-columns:1fr}}@media print{body>*:not(dialog){display:none!important}dialog{position:static;display:block;width:100%;max-height:none;box-shadow:none;border:0}.modalhead,.noprint{display:none!important}.modalbody{padding:0}}
+.password-wrap{position:relative}.password-wrap input{padding-inline-end:52px;min-height:46px}.password-wrap input::-ms-reveal{display:none}#passwordVisibility{position:absolute;inset-inline-end:2px;top:50%;transform:translateY(-50%);width:44px;height:42px;display:grid;place-items:center;border:0;border-radius:8px;background:transparent;color:var(--muted)}#passwordVisibility:hover{background:var(--soft)}#passwordVisibility[aria-pressed="true"]{color:var(--accent)}#passwordVisibility[aria-pressed="false"] .eye-slash{display:none}
+.btn.whatsapp{background:#147842;border-color:#147842;color:white}.btn.whatsapp:hover{background:#105e34}</style></head><body><header class="bar"><div class="wrap nav"><button class="brand" id="home"><span class="logo">▤</span><span>منصة كتب مستعملة</span></button><nav class="navlinks" id="navlinks"></nav><div class="actions" id="actions"></div></div></header>
+<main class="wrap"><section id="market"><div class="hero"><div><h1 data-ar="منصة كتب مستعملة" data-en="Used Books Platform"></h1><p data-ar="منصة تجمع الطلاب والقراء لبيع الكتب وتبادلها والتبرع بها. وفّر المال، وامنح كتبك حياة جديدة." data-en="A marketplace for students and readers to sell, exchange and donate books. Save money and give books a new life."></p><div class="search"><input id="search" type="search" aria-label="Search"><button class="btn primary" id="searchBtn" data-ar="بحث" data-en="Search"></button></div></div><div class="art" aria-hidden="true"><svg viewBox="0 0 300 220" xmlns="http://www.w3.org/2000/svg"><circle cx="150" cy="110" r="97" fill="#2c6249"/><path d="M30 170h240" stroke="#d7b77b" stroke-width="3"/><g transform="translate(51 40) rotate(-8 40 70)"><rect width="67" height="132" rx="5" fill="#e4b66f"/><rect x="7" width="5" height="132" fill="#b48a4e"/><path d="M22 29h32M22 38h25M22 102h32" stroke="#714c29" stroke-width="3"/><circle cx="38" cy="70" r="16" fill="none" stroke="#714c29" stroke-width="2"/></g><g transform="translate(119 23)"><rect width="65" height="145" rx="5" fill="#f4eee1"/><rect x="7" width="5" height="145" fill="#c8bc9d"/><path d="M21 30h32M21 41h28M21 112h32" stroke="#55745d" stroke-width="3"/><path d="M28 88q10-29 20 0M38 60v33" fill="none" stroke="#55745d" stroke-width="2"/></g><g transform="translate(187 49) rotate(12 30 60)"><rect width="58" height="117" rx="5" fill="#8fc3ab"/><rect x="6" width="5" height="117" fill="#579177"/><path d="M19 26h29M19 36h23M19 90h29" stroke="#244c3b" stroke-width="3"/><path d="M20 55l23 0-11 22z" fill="none" stroke="#244c3b" stroke-width="2"/></g><path d="M243 41v16m-8-8h16M60 18v12m-6-6h12" stroke="#e4b66f" stroke-width="2"/></svg></div></div><div class="stats" id="stats"></div><div class="sectionhead" id="booksHead"><h2 data-ar="اكتشف الكتب" data-en="Explore books"></h2><div class="inline"><button class="btn small" id="assistantBtn" data-ar="✦ مساعد البحث" data-en="✦ Search assistant"></button><button class="btn small" id="requestBtn" data-ar="+ اطلب كتابًا" data-en="+ Request a book"></button></div></div><div class="filters"><div class="tabs" id="tabs"></div><div class="filtergrid" id="filters"></div></div><p class="muted" id="results"></p><div class="cards" id="cards"></div><div class="sectionhead"><h2 data-ar="كتب مقترحة لك" data-en="Recommended for you"></h2><span class="muted" data-ar="حسب البحث والمفضلة، أو أحدث الكتب" data-en="Based on search and favorites, or latest books"></span></div><div class="cards" id="suggestions"></div><div class="sectionhead"><h2 data-ar="الكتب المطلوبة" data-en="Wanted books"></h2></div><div class="panel" id="wanted"></div></section><section id="other" hidden></section></main><footer class="footer"><div class="wrap"><span data-ar="منصة كتب مستعملة © 2026 • نموذج محلي لتبادل المعرفة" data-en="Used Books Platform © 2026 • Local knowledge-sharing prototype"></span><span data-ar="البيانات محفوظة في هذا المتصفح فقط • لا توجد قاعدة بيانات خارجية" data-en="Data stays in this browser • No external database"></span></div></footer><dialog id="dialog"><div class="modalhead"><h2 id="modalTitle"></h2><button class="close" id="close" aria-label="Close">×</button></div><div class="modalbody" id="modalBody"></div></dialog><div id="toast" class="toast" role="status" hidden></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id), esc=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), read=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch{return d}}, key='raff_v2', uid=()=>crypto.randomUUID?.()||Date.now().toString(36)+Math.random().toString(36).slice(2), now=()=>Date.now();
+const terms={first:['الأول','First'],second:['الثاني','Second'],third:['الثالث','Third'],na:['غير محدد','Not specified']}, conditions={new:['جديد','New'],excellent:['ممتاز','Excellent'],good:['جيد','Good'],fair:['مقبول','Fair']}, types={sale:['للبيع','For sale'],exchange:['للتبادل','Exchange'],donate:['للتبرع','Donation']}, statuses={available:['متاح','Available'],reserved:['محجوز','Reserved'],sold:['تم البيع','Sold'],exchanged:['تم التبادل','Exchanged'],donated:['تم التبرع','Donated']};
+const seed=[{id:'demo1',title:'الخيميائي',author:'باولو كويلو',type:'sale',price:30,seller:'أحمد علي',sellerEmail:'ahmed@example.com',city:'الأحساء',condition:'excellent',description:'رواية عن البحث عن الأحلام والمعنى.'}].map((b,i)=>({...b,demo:true,status:'available',created:now()-i*1000,phone:'',image:''}));
+let db=read(key,null);if(!db){let old=read('books',null);db={books:Array.isArray(old)?old.map((b,i)=>({...b,id:String(b.id??uid()),condition:b.condition||'good',status:'available',created:now()-i*1000})):seed,users:[],requests:[],messages:[],reports:[],ratings:[],favorites:{},notices:[],prefs:{},session:null};}for(const k of ['books','users','requests','messages','reports','ratings','notices'])if(!Array.isArray(db[k]))db[k]=[];db.favorites??={};db.prefs??={};
+// Remove retired sample listings from previously saved catalogs.
+db.books = db.books.filter(book => {
+    if (book.demo && ['demo2', 'demo3', 'demo4'].includes(book.id)) return false;
+    return !(String(book.id) === '2' && book.sellerEmail === 'sara@example.com' && book.title === 'فن اللامبالاة');
+});
+let lang=db.prefs.lang==='en'?'en':'ar', view='market', tab='all', filters={city:'',condition:'',sort:'new'}, query='', user=()=>db.users.find(u=>u.email===db.session&&!u.blocked), owner=b=>user()?.email===b.sellerEmail, L=(a,e)=>lang==='ar'?a:e, label=(o,k)=>o[k]?.[lang==='ar'?0:1]||k||'—', money=b=>b.type==='sale'?`${Number(b.price).toLocaleString(lang==='ar'?'ar-SA':'en-US',{maximumFractionDigits:2})} ${L('ر.س','SAR')}`:b.type==='donate'?L('مجانًا','Free'):L('للتبادل','Exchange'), done=b=>['sold','exchanged','donated'].includes(b.status), favorites=()=>db.favorites[user()?.email||'guest']||[], norm=s=>String(s||'').toLowerCase().replace(/[\u064B-\u065F\u0670]/g,'').replace(/[إأآ]/g,'ا').trim(), date=t=>new Date(t).toLocaleDateString(lang==='ar'?'ar-SA':'en-GB'), opts=(o)=>Object.entries(o).map(([k,v])=>`<option value="${esc(k)}">${esc(Array.isArray(v)?v[lang==='ar'?0:1]:v)}</option>`).join('');
+let toastTimer;function toast(s){$('toast').textContent=s;$('toast').hidden=false;clearTimeout(toastTimer);toastTimer=setTimeout(()=>$('toast').hidden=true,3800)}function save(){try{localStorage.setItem(key,JSON.stringify(db));return true}catch(e){toast(L('تعذر الحفظ: مساحة المتصفح ممتلئة أو التخزين غير متاح.','Save failed: browser storage is full or unavailable.'));return false}}function mutate(fn){let old=JSON.stringify(db);fn();if(!save()){db=JSON.parse(old);return false}return true}function need(fn){if(!user()){auth();return false}fn();return true}function translate(){document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';document.body.classList.toggle('dark',!!db.prefs.dark);document.querySelectorAll('[data-ar]').forEach(e=>e.textContent=e.dataset[lang]);$('search').placeholder=L('ابحث باسم الكتاب أو المؤلف أو المادة…','Search by title, author or subject…')}
+function btn(text,act,id='',cls='btn small'){return `<button type="button" class="${cls}" data-act="${act}" data-id="${esc(id)}">${text}</button>`}function openModal(title,html){$('modalTitle').textContent=title;$('modalBody').innerHTML=html;if(!$('dialog').open)$('dialog').showModal()}function closeModal(){if($('dialog').open)$('dialog').close()}$('close').onclick=closeModal;$('dialog').addEventListener('click',e=>{if(e.target===$('dialog'))closeModal()});function notice(a,e){return `<div class="notice">${L(a,e)}</div>`}function field(name,a,e,html,full=false){return `<div class="${full?'full':''}"><label for="f_${name}">${L(a,e)}</label>${html}</div>`}function inp(name,value='',type='text',extra=''){return `<input id="f_${name}" name="${name}" type="${type}" value="${esc(value)}" ${extra}>`}function sel(name,o,value='',blank=false){return `<select id="f_${name}" name="${name}">${blank?`<option value="">${L('اختر / غير محدد','Select / unspecified')}</option>`:''}${opts(o)}</select>`}function bindSelect(form,values){for(let [k,v] of Object.entries(values))if(form.elements[k]?.tagName==='SELECT')form.elements[k].value=v??''}function submit(label){return `<button class="btn primary full" type="submit">${label}</button>`}function rating(email){let a=db.ratings.filter(r=>r.seller===email);return a.length?`★ ${(a.reduce((n,r)=>n+r.score,0)/a.length).toFixed(1)} (${a.length})`:L('لا تقييمات','No ratings')}
+function bookRating(id){let a=db.ratings.filter(r=>r.bookRating===String(id));return a.length?`★ ${(a.reduce((n,r)=>n+r.score,0)/a.length).toFixed(1)} (${a.length})`:L('لا تقييمات للكتاب','No book ratings')}
+function renderNav(){let u=user(), unread=u?db.notices.filter(n=>n.to===u.email&&!n.read).length:0;$('navlinks').innerHTML=btn(L('الكتب','Books'),'view','market','ghost')+btn(`♡ ${L('المفضلة','Favorites')}`,'view','favorites','ghost')+btn(L('طلباتي','Requests'),'view','requests','ghost')+(u?btn(L('الرسائل','Messages'),'view','messages','ghost')+btn(`${L('الإشعارات','Alerts')}${unread?' ('+unread+')':''}`,'view','notices','ghost'):'');$('actions').innerHTML=btn(lang==='ar'?'EN':'عربي','language','','ghost')+btn(db.prefs.dark?'☀':'☾','theme','','ghost')+btn(L('+ أضف كتابًا','+ Add book'),'add','','btn gold')+(u?btn('◉ '+esc(u.name),'view','profile','btn small')+btn(L('خروج','Log out'),'logout','','ghost'):btn(L('دخول','Sign in'),'auth','','btn primary small'))}
+function cover(b,cls='cover'){let palette=['#356b55','#a57548','#526b91','#855d72','#477d87'],col=palette[String(b.id).split('').reduce((a,c)=>a+c.charCodeAt(0),0)%palette.length],valid=/^(https?:\/\/|data:image\/(?:png|jpeg|webp|gif);base64,)/i.test(b.image||'');return `<div class="${cls}" data-act="detail" data-id="${esc(b.id)}"><div class="mock" style="background:${col}"><span>منصة كتب مستعملة</span>${esc(b.title)}<span>${esc(b.author||'')}</span></div>${valid?`<img src="${esc(b.image)}" alt="${esc(b.title)}" loading="lazy" onerror="this.remove()">`:''}</div>`}function whatsappButton(book) {
+    const label = L('تواصل واتساب', 'Contact on WhatsApp');
+    const phone = String(book.phone || '').replace(/[^0-9]/g, '')
+        .replace(/^00/, '').replace(/^0(5[0-9]{8})$/, '966$1');
+    if (book.demo || !/^[1-9][0-9]{8,14}$/.test(phone)) {
+        return btn(label, 'noWhatsApp', book.id, 'btn small whatsapp');
+    }
+    const message = encodeURIComponent('مرحبًا، أنا مهتم بكتاب «' + book.title + '» على منصة كتب مستعملة.');
+    return `<a class="btn small whatsapp" href="https://wa.me/${phone}?text=${message}" target="_blank" rel="noopener noreferrer">${label}</a>`;
+}
+function card(b){return `<article class="card"><div style="position:relative">${cover(b)}<button class="heart ${favorites().includes(String(b.id))?'on':''}" data-act="favorite" data-id="${esc(b.id)}" aria-label="${L('المفضلة','Favorite')}">${favorites().includes(String(b.id))?'♥':'♡'}</button></div><div class="cardbody"><span class="badge ${b.status==='available'?esc(b.type):'closed'}">${esc(b.status==='available'?label(types,b.type):label(statuses,b.status))}</span><h3>${esc(b.title)}</h3><div class="meta">${esc(b.author)}</div><div class="meta">⌖ ${esc(b.city||L('غير محدد','Unspecified'))} · ${esc(label(conditions,b.condition))}</div><div class="meta">${esc(b.seller)} · <span class="stars">${esc(rating(b.sellerEmail))}</span></div><div class="meta">${esc(bookRating(b.id))}</div><div class="price">${esc(money(b))}</div><div class="cardbuttons">${btn(L('التفاصيل','Details'),'detail',b.id,'btn small primary')}${owner(b)?btn(L('تعديل','Edit'),'edit',b.id):whatsappButton(b)}</div></div></article>`}function grid(a){return a.length?a.map(card).join(''):`<div class="empty">${L('لا توجد كتب مطابقة. جرّب تغيير البحث أو الفلاتر.','No matching books. Try changing search or filters.')}</div>`}function match(b,q){let hay=norm([b.title,b.author,b.seller,b.city,b.subject,b.grade,b.college].join(' '));return norm(q).split(/\s+/).every(w=>hay.includes(w))}function renderMarket(){let avail=db.books.filter(b=>b.status==='available');$('stats').innerHTML=[[avail.length,L('كتاب متاح','Available books')],[db.users.length,L('حساب محلي','Local accounts')],[db.books.filter(b=>b.status==='exchanged').length,L('تبادل مكتمل','Completed exchanges')],[db.books.filter(b=>b.status==='donated').length,L('كتاب متبرع به','Books donated')]].map(([n,t])=>`<div class="stat"><strong>${n}</strong><span>${t}</span></div>`).join('');$('tabs').innerHTML=[['all',L('الكل','All')],...Object.keys(types).map(k=>[k,label(types,k)])].map(([k,t])=>btn(t,'tab',k,'chip '+(tab===k?'active':''))).join('');let cities=Object.fromEntries([...new Set(db.books.map(b=>b.city).filter(Boolean))].sort().map(c=>[c,c]));let specs=[['city',cities,L('كل المدن','All cities')],['condition',conditions,L('كل الحالات','All conditions')],['sort',{new:[ 'الأحدث','Newest'],low:['السعر: الأقل','Price: low'],high:['السعر: الأعلى','Price: high'],popular:['الأكثر طلبًا','Most requested']},'']];$('filters').innerHTML=specs.map(([k,o,p])=>`<select aria-label="${esc(p||L('الترتيب','Sort'))}" data-filter="${k}">${p?`<option value="">${p}</option>`:''}${opts(o)}</select>`).join('');$('filters').querySelectorAll('select').forEach(s=>{s.value=filters[s.dataset.filter];s.onchange=()=>{filters[s.dataset.filter]=s.value;renderMarket()}});let a=db.books.filter(b=>!done(b)&&(tab==='all'||b.type===tab)&&match(b,query)&&['city','condition'].every(k=>!filters[k]||filters[k]===b[k]));let demand=b=>db.requests.filter(r=>match(b,r.title)).length+(b.reservedBy?1:0);a.sort((a,b)=>filters.sort==='low'?a.price-b.price:filters.sort==='high'?b.price-a.price:filters.sort==='popular'?demand(b)-demand(a):b.created-a.created);$('results').textContent=`${a.length} ${L('نتيجة','results')}`;$('cards').innerHTML=grid(a);let interests=db.books.filter(b=>favorites().includes(String(b.id))).map(b=>b.author).filter(Boolean);let rec=avail.filter(b=>!favorites().includes(String(b.id))).sort((a,b)=>((interests.includes(b.author)?2:0)+(query&&match(b,query)?3:0))-((interests.includes(a.author)?2:0)+(query&&match(a,query)?3:0))||b.created-a.created).slice(0,4);$('suggestions').innerHTML=grid(rec);$('wanted').innerHTML=db.requests.length?db.requests.slice().sort((a,b)=>b.created-a.created).map(r=>`<div class="rowitem"><div><strong>${esc(r.title)}</strong><p class="muted">${esc(r.city||'—')} · ${esc(r.name)} · ${date(r.created)}</p><p>${esc(r.notes)}</p></div>${btn(L('لدي هذا الكتاب','I have this book'),'fulfill',r.id)}</div>`).join(''):`<span class="muted">${L('لا توجد طلبات حتى الآن. اطلب كتابك الأول!','No requests yet. Request your first book!')}</span>`}
+function show(v='market'){view=v;$('market').hidden=v!=='market';$('other').hidden=v==='market';renderNav();if(v==='market')renderMarket();else renderOther();translate()}function refresh(){show(view)}
+function renderOther(){let u=user(), title={favorites:L('المفضلة','Favorites'),requests:L('طلباتي','My requests'),messages:L('المحادثات','Messages'),notices:L('الإشعارات','Notifications'),profile:L('حسابي','My account'),admin:L('لوحة الإدارة المحلية','Local admin dashboard')}[view]||'';let h=`<div class="sectionhead"><h2>${title}</h2>${btn(L('العودة للكتب','Back to books'),'view','market')}</div>`;if(view==='favorites')h+=`<div class="cards">${grid(db.books.filter(b=>favorites().includes(String(b.id))))}</div>`;else if(!u){h+=`<div class="panel">${L('سجل الدخول أولًا.','Sign in first.')} ${btn(L('دخول','Sign in'),'auth')}</div>`}else if(view==='requests'){h+=`<div class="panel">${btn(L('+ اطلب كتابًا','+ Request a book'),'request')} ${db.requests.filter(r=>r.email===u.email).map(r=>`<div class="rowitem"><div><strong>${esc(r.title)}</strong><p>${esc(r.notes)}</p><p class="muted">${db.books.filter(b=>b.status==='available'&&match(b,r.title)).length} ${L('كتاب مطابق متاح','matching available books')}</p></div>${btn(L('حذف','Delete'),'removeRequest',r.id,'btn small danger')}</div>`).join('')||`<p class="muted">${L('لا توجد طلبات.','No requests.')}</p>`}</div>`;let rs=db.books.filter(b=>b.reservedBy===u.email);h+=`<div class="panel"><h3>${L('حجوزاتي','My reservations')}</h3>${rs.map(b=>`<div class="rowitem">${esc(b.title)} ${esc(label(statuses,b.status))} ${b.status==='reserved'?btn(L('إلغاء الحجز','Cancel reservation'),'cancelReserve',b.id):''}</div>`).join('')||L('لا توجد حجوزات.','No reservations.')}</div>`}else if(view==='messages'){let ms=db.messages.filter(m=>m.from===u.email||m.to===u.email);h+=notice('الرسائل محلية بين الحسابات في هذا المتصفح فقط، وليست مراسلة عبر الإنترنت.','Messages are local to accounts in this browser; they are not sent online.');h+=`<div class="panel">${ms.slice().reverse().map(m=>`<div class="rowitem"><div><strong>${esc(m.from===u.email?L('إلى: ','To: ')+m.to:L('من: ','From: ')+m.from)}</strong><p>${esc(m.text)}</p><span class="muted">${date(m.created)}</span></div>${btn(L('رد','Reply'),'reply',m.id)}</div>`).join('')||L('لا توجد رسائل.','No messages.')}</div>`}else if(view==='notices'){let ns=db.notices.filter(n=>n.to===u.email);h+=`<div class="panel">${btn(L('تحديد الكل كمقروء','Mark all read'),'readNotices')}${ns.slice().reverse().map(n=>`<div class="rowitem"><div>${n.read?'':'● '}${esc(n[lang]||n.ar)}<p class="muted">${date(n.created)}</p></div>${n.book?btn(L('عرض','View'),'detail',n.book):''}</div>`).join('')||`<p>${L('لا توجد إشعارات.','No alerts.')}</p>`}</div>`}else if(view==='profile'){let mine=db.books.filter(b=>owner(b)), donated=mine.filter(b=>b.status==='donated').length;h+=`<div class="panel"><h3>${esc(u.name)}</h3><p class="muted">${esc(u.email)} · ${esc(u.phone||'—')} · ${esc(rating(u.email))}</p><div class="inline">${btn(L('تعديل الحساب','Edit profile'),'editProfile')}${btn(L('شهادة شكر','Certificate'),'certificate')}${u.admin?btn(L('لوحة الإدارة','Admin'),'view','admin'):''}</div><div class="notice">${L('نقاط التبرع','Donation points')}: ${donated*10} · ${L('كتب أعيد استخدامها','Books reused')}: ${mine.filter(done).length}</div></div><div class="sectionhead"><h2>${L('كتبي المنشورة','My listings')}</h2>${btn(L('إضافة','Add'),'add')}</div><div class="cards">${grid(mine)}</div>`}else if(view==='admin'){if(!u.admin)h+=notice('ليس لديك صلاحية الإدارة.','You do not have admin access.');else{h+=notice('لوحة تجريبية محلية؛ أول حساب جديد هو المشرف. لا تُعد حماية أو صلاحيات خادم حقيقية.','Local demo dashboard; the first new account is administrator. Not real server-side security.');h+=`<div class="panel"><h3>${L('المستخدمون','Users')} (${db.users.length})</h3>${db.users.map(x=>`<div class="rowitem">${esc(x.name)} · ${esc(x.email)} ${x.admin?L('مشرف','Admin'):btn(x.blocked?L('إلغاء الحظر','Unblock'):L('حظر','Block'),'block',x.email)}</div>`).join('')}</div><div class="panel"><h3>${L('البلاغات','Reports')} (${db.reports.length})</h3>${db.reports.map(r=>`<div class="rowitem"><div>${esc(r.reason)}<p class="muted">${esc(r.from)} · ${esc(db.books.find(b=>String(b.id)===r.book)?.title||'—')} · ${r.resolved?L('تمت المراجعة','Reviewed'):L('جديد','New')}</p></div>${!r.resolved?btn(L('تمت المراجعة','Resolve'),'resolve',r.id):''}</div>`).join('')||L('لا توجد بلاغات.','No reports.')}</div><div class="panel"><h3>${L('إدارة الكتب','Manage books')}</h3>${db.books.map(b=>`<div class="rowitem">${esc(b.title)} ${btn(L('حذف','Delete'),'delete',b.id,'btn small danger')}</div>`).join('')}</div>`}}$('other').innerHTML=h}
+function notify(to,ar,en,book){if(to)db.notices.push({id:uid(),to,ar,en,book:book&&String(book),created:now(),read:false})}function auth(reg=false){openModal(reg?L('إنشاء حساب','Create account'):L('تسجيل الدخول','Sign in'),`<form id="authForm" class="formgrid">${reg?field('name','الاسم','Name',inp('name','','text','required maxlength="60"'),true)+field('phone','واتساب (اختياري)','WhatsApp (optional)',inp('phone','','tel','autocomplete="tel" maxlength="24"'),true):''}${field('email','البريد الإلكتروني','Email',inp('email','','email','required maxlength="120"'),true)}${field('password','كلمة المرور','Password',`<div class="password-wrap">${inp('password','','password',`required ${reg?'minlength="8"':''} maxlength="128" autocomplete="${reg?'new-password':'current-password'}"`)}<button type="button" id="passwordVisibility" aria-pressed="false" aria-controls="f_password" aria-label="${L('كلمة المرور مرئية','Password visible')}" title="${L('إظهار كلمة المرور','Show password')}"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="eye-slash" d="m4 3 16 18"/></svg></button></div>`,true)}${reg?'<small class="full">'+L('كلمة المرور ٨ أحرف على الأقل.','Use at least 8 characters for the password.')+'</small>':''}<p id="authStatus" class="full" role="status" hidden></p>${submit(reg?L('إنشاء الحساب','Create account'):L('دخول','Sign in'))}</form><p>${btn(reg?L('لدي حساب','Already have an account'):L('إنشاء حساب جديد','Create a new account'),reg?'auth':'register')}</p>`);
+const visibility = $('passwordVisibility');
+visibility.onclick = () => {
+    const input = $('f_password');
+    const show = input.type === 'password';
+    input.type = show ? 'text' : 'password';
+    visibility.setAttribute('aria-pressed', String(show));
+    visibility.title = show ? L('إخفاء كلمة المرور','Hide password') : L('إظهار كلمة المرور','Show password');
+};
+$('authForm').onsubmit=async e=>{e.preventDefault();let f=e.currentTarget, d=Object.fromEntries(new FormData(f)), email=d.email.trim().toLowerCase(), u=db.users.find(x=>x.email===email), button=f.querySelector('button[type=submit]');const feedback = message => {
+ const status = $('authStatus');
+ status.hidden = false;
+ status.textContent = message;
+};
+button.disabled=true;
+feedback(reg ? L('جارٍ إنشاء الحساب…','Creating account…') : L('جارٍ تسجيل الدخول…','Signing in…'));
+try{if(reg){if(u){feedback(L('البريد مسجل بالفعل','Email already registered'));return}const name = d.name.trim();
+if (!name) {feedback(L('أدخل اسمك.','Enter your name.'));return;}
+const phone = (d.phone || '').replace(/[٠-٩]/g, c => c.charCodeAt(0)-1632).replace(/[۰-۹]/g,c => c.charCodeAt(0)-1776).replace(/[\s()-]/g,'');
+if (phone && !/^\+?\d{9,15}$/.test(phone)) {feedback(L('تحقق من رقم واتساب أو اتركه فارغًا.','Check the WhatsApp number or leave it empty.'));return;}
+let salt=Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('');let hash=await passwordHash(d.password,salt);if(!mutate(()=>{db.users.push({name,email,phone:phone.replace(/\D/g,''),salt,hash,admin:db.users.length===0});db.session=email;let guest=db.favorites.guest||[];db.favorites[email]=[...new Set([...(db.favorites[email]||[]),...guest])]}))return feedback($('toast').textContent)}else{if(!u||u.blocked||await passwordHash(d.password,u.salt)!==u.hash){feedback(L('بيانات الدخول غير صحيحة أو الحساب محظور','Invalid credentials or blocked account'));return}if(!mutate(()=>db.session=email))return feedback($('toast').textContent)}closeModal();refresh();toast(L('تم تسجيل الدخول','Signed in'))}catch(err){feedback(L('تعذرت معالجة الحساب. نزّل الملف وافتحه في متصفح حديث يسمح بالتخزين المحلي.','Account processing failed. Download the file and open it in a modern browser with local storage enabled.'))}finally{button.disabled=false}}}
+/* hash.js and minimalistic-assert by Fedor Indutny, MIT license.
+inherits license:
+The ISC License
+
+Copyright (c) Isaac Z. Schlueter
+
+Permission to use, copy, modify, and/or distribute this software for any
+purpose with or without fee is hereby granted, provided that the above
+copyright notice and this permission notice appear in all copies.
+
+THE SOFTWARE IS PROVIDED "AS IS" AND THE AUTHOR DISCLAIMS ALL WARRANTIES WITH
+REGARD TO THIS SOFTWARE INCLUDING ALL IMPLIED WARRANTIES OF MERCHANTABILITY AND
+FITNESS. IN NO EVENT SHALL THE AUTHOR BE LIABLE FOR ANY SPECIAL, DIRECT,
+INDIRECT, OR CONSEQUENTIAL DAMAGES OR ANY DAMAGES WHATSOEVER RESULTING FROM
+LOSS OF USE, DATA OR PROFITS, WHETHER IN AN ACTION OF CONTRACT, NEGLIGENCE OR
+OTHER TORTIOUS ACTION, ARISING OUT OF OR IN CONNECTION WITH THE USE OR
+PERFORMANCE OF THIS SOFTWARE.
+
+ */
+const localHmac = (() => {
+ const factories = {
+"sha/256":function(module,exports,require){
+'use strict';
+
+var utils = require("utils");
+var common = require("common");
+var shaCommon = require("sha/common");
+var assert = require("minimalistic-assert");
+
+var sum32 = utils.sum32;
+var sum32_4 = utils.sum32_4;
+var sum32_5 = utils.sum32_5;
+var ch32 = shaCommon.ch32;
+var maj32 = shaCommon.maj32;
+var s0_256 = shaCommon.s0_256;
+var s1_256 = shaCommon.s1_256;
+var g0_256 = shaCommon.g0_256;
+var g1_256 = shaCommon.g1_256;
+
+var BlockHash = common.BlockHash;
+
+var sha256_K = [
+  0x428a2f98, 0x71374491, 0xb5c0fbcf, 0xe9b5dba5,
+  0x3956c25b, 0x59f111f1, 0x923f82a4, 0xab1c5ed5,
+  0xd807aa98, 0x12835b01, 0x243185be, 0x550c7dc3,
+  0x72be5d74, 0x80deb1fe, 0x9bdc06a7, 0xc19bf174,
+  0xe49b69c1, 0xefbe4786, 0x0fc19dc6, 0x240ca1cc,
+  0x2de92c6f, 0x4a7484aa, 0x5cb0a9dc, 0x76f988da,
+  0x983e5152, 0xa831c66d, 0xb00327c8, 0xbf597fc7,
+  0xc6e00bf3, 0xd5a79147, 0x06ca6351, 0x14292967,
+  0x27b70a85, 0x2e1b2138, 0x4d2c6dfc, 0x53380d13,
+  0x650a7354, 0x766a0abb, 0x81c2c92e, 0x92722c85,
+  0xa2bfe8a1, 0xa81a664b, 0xc24b8b70, 0xc76c51a3,
+  0xd192e819, 0xd6990624, 0xf40e3585, 0x106aa070,
+  0x19a4c116, 0x1e376c08, 0x2748774c, 0x34b0bcb5,
+  0x391c0cb3, 0x4ed8aa4a, 0x5b9cca4f, 0x682e6ff3,
+  0x748f82ee, 0x78a5636f, 0x84c87814, 0x8cc70208,
+  0x90befffa, 0xa4506ceb, 0xbef9a3f7, 0xc67178f2
+];
+
+function SHA256() {
+  if (!(this instanceof SHA256))
+    return new SHA256();
+
+  BlockHash.call(this);
+  this.h = [
+    0x6a09e667, 0xbb67ae85, 0x3c6ef372, 0xa54ff53a,
+    0x510e527f, 0x9b05688c, 0x1f83d9ab, 0x5be0cd19
+  ];
+  this.k = sha256_K;
+  this.W = new Array(64);
+}
+utils.inherits(SHA256, BlockHash);
+module.exports = SHA256;
+
+SHA256.blockSize = 512;
+SHA256.outSize = 256;
+SHA256.hmacStrength = 192;
+SHA256.padLength = 64;
+
+SHA256.prototype._update = function _update(msg, start) {
+  var W = this.W;
+
+  for (var i = 0; i < 16; i++)
+    W[i] = msg[start + i];
+  for (; i < W.length; i++)
+    W[i] = sum32_4(g1_256(W[i - 2]), W[i - 7], g0_256(W[i - 15]), W[i - 16]);
+
+  var a = this.h[0];
+  var b = this.h[1];
+  var c = this.h[2];
+  var d = this.h[3];
+  var e = this.h[4];
+  var f = this.h[5];
+  var g = this.h[6];
+  var h = this.h[7];
+
+  assert(this.k.length === W.length);
+  for (i = 0; i < W.length; i++) {
+    var T1 = sum32_5(h, s1_256(e), ch32(e, f, g), this.k[i], W[i]);
+    var T2 = sum32(s0_256(a), maj32(a, b, c));
+    h = g;
+    g = f;
+    f = e;
+    e = sum32(d, T1);
+    d = c;
+    c = b;
+    b = a;
+    a = sum32(T1, T2);
+  }
+
+  this.h[0] = sum32(this.h[0], a);
+  this.h[1] = sum32(this.h[1], b);
+  this.h[2] = sum32(this.h[2], c);
+  this.h[3] = sum32(this.h[3], d);
+  this.h[4] = sum32(this.h[4], e);
+  this.h[5] = sum32(this.h[5], f);
+  this.h[6] = sum32(this.h[6], g);
+  this.h[7] = sum32(this.h[7], h);
+};
+
+SHA256.prototype._digest = function digest(enc) {
+  if (enc === 'hex')
+    return utils.toHex32(this.h, 'big');
+  else
+    return utils.split32(this.h, 'big');
+};
+
+},
+"sha/common":function(module,exports,require){
+'use strict';
+
+var utils = require("utils");
+var rotr32 = utils.rotr32;
+
+function ft_1(s, x, y, z) {
+  if (s === 0)
+    return ch32(x, y, z);
+  if (s === 1 || s === 3)
+    return p32(x, y, z);
+  if (s === 2)
+    return maj32(x, y, z);
+}
+exports.ft_1 = ft_1;
+
+function ch32(x, y, z) {
+  return (x & y) ^ ((~x) & z);
+}
+exports.ch32 = ch32;
+
+function maj32(x, y, z) {
+  return (x & y) ^ (x & z) ^ (y & z);
+}
+exports.maj32 = maj32;
+
+function p32(x, y, z) {
+  return x ^ y ^ z;
+}
+exports.p32 = p32;
+
+function s0_256(x) {
+  return rotr32(x, 2) ^ rotr32(x, 13) ^ rotr32(x, 22);
+}
+exports.s0_256 = s0_256;
+
+function s1_256(x) {
+  return rotr32(x, 6) ^ rotr32(x, 11) ^ rotr32(x, 25);
+}
+exports.s1_256 = s1_256;
+
+function g0_256(x) {
+  return rotr32(x, 7) ^ rotr32(x, 18) ^ (x >>> 3);
+}
+exports.g0_256 = g0_256;
+
+function g1_256(x) {
+  return rotr32(x, 17) ^ rotr32(x, 19) ^ (x >>> 10);
+}
+exports.g1_256 = g1_256;
+
+},
+"common":function(module,exports,require){
+'use strict';
+
+var utils = require("utils");
+var assert = require("minimalistic-assert");
+
+function BlockHash() {
+  this.pending = null;
+  this.pendingTotal = 0;
+  this.blockSize = this.constructor.blockSize;
+  this.outSize = this.constructor.outSize;
+  this.hmacStrength = this.constructor.hmacStrength;
+  this.padLength = this.constructor.padLength / 8;
+  this.endian = 'big';
+
+  this._delta8 = this.blockSize / 8;
+  this._delta32 = this.blockSize / 32;
+}
+exports.BlockHash = BlockHash;
+
+BlockHash.prototype.update = function update(msg, enc) {
+  // Convert message to array, pad it, and join into 32bit blocks
+  msg = utils.toArray(msg, enc);
+  if (!this.pending)
+    this.pending = msg;
+  else
+    this.pending = this.pending.concat(msg);
+  this.pendingTotal += msg.length;
+
+  // Enough data, try updating
+  if (this.pending.length >= this._delta8) {
+    msg = this.pending;
+
+    // Process pending data in blocks
+    var r = msg.length % this._delta8;
+    this.pending = msg.slice(msg.length - r, msg.length);
+    if (this.pending.length === 0)
+      this.pending = null;
+
+    msg = utils.join32(msg, 0, msg.length - r, this.endian);
+    for (var i = 0; i < msg.length; i += this._delta32)
+      this._update(msg, i, i + this._delta32);
+  }
+
+  return this;
+};
+
+BlockHash.prototype.digest = function digest(enc) {
+  this.update(this._pad());
+  assert(this.pending === null);
+
+  return this._digest(enc);
+};
+
+BlockHash.prototype._pad = function pad() {
+  var len = this.pendingTotal;
+  var bytes = this._delta8;
+  var k = bytes - ((len + this.padLength) % bytes);
+  var res = new Array(k + this.padLength);
+  res[0] = 0x80;
+  for (var i = 1; i < k; i++)
+    res[i] = 0;
+
+  // Append length
+  len <<= 3;
+  if (this.endian === 'big') {
+    for (var t = 8; t < this.padLength; t++)
+      res[i++] = 0;
+
+    res[i++] = 0;
+    res[i++] = 0;
+    res[i++] = 0;
+    res[i++] = 0;
+    res[i++] = (len >>> 24) & 0xff;
+    res[i++] = (len >>> 16) & 0xff;
+    res[i++] = (len >>> 8) & 0xff;
+    res[i++] = len & 0xff;
+  } else {
+    res[i++] = len & 0xff;
+    res[i++] = (len >>> 8) & 0xff;
+    res[i++] = (len >>> 16) & 0xff;
+    res[i++] = (len >>> 24) & 0xff;
+    res[i++] = 0;
+    res[i++] = 0;
+    res[i++] = 0;
+    res[i++] = 0;
+
+    for (t = 8; t < this.padLength; t++)
+      res[i++] = 0;
+  }
+
+  return res;
+};
+
+},
+"utils":function(module,exports,require){
+'use strict';
+
+var assert = require("minimalistic-assert");
+var inherits = require("inherits");
+
+exports.inherits = inherits;
+
+function isSurrogatePair(msg, i) {
+  if ((msg.charCodeAt(i) & 0xFC00) !== 0xD800) {
+    return false;
+  }
+  if (i < 0 || i + 1 >= msg.length) {
+    return false;
+  }
+  return (msg.charCodeAt(i + 1) & 0xFC00) === 0xDC00;
+}
+
+function toArray(msg, enc) {
+  if (Array.isArray(msg))
+    return msg.slice();
+  if (!msg)
+    return [];
+  var res = [];
+  if (typeof msg === 'string') {
+    if (!enc) {
+      // Inspired by stringToUtf8ByteArray() in closure-library by Google
+      // https://github.com/google/closure-library/blob/8598d87242af59aac233270742c8984e2b2bdbe0/closure/goog/crypt/crypt.js#L117-L143
+      // Apache License 2.0
+      // https://github.com/google/closure-library/blob/master/LICENSE
+      var p = 0;
+      for (var i = 0; i < msg.length; i++) {
+        var c = msg.charCodeAt(i);
+        if (c < 128) {
+          res[p++] = c;
+        } else if (c < 2048) {
+          res[p++] = (c >> 6) | 192;
+          res[p++] = (c & 63) | 128;
+        } else if (isSurrogatePair(msg, i)) {
+          c = 0x10000 + ((c & 0x03FF) << 10) + (msg.charCodeAt(++i) & 0x03FF);
+          res[p++] = (c >> 18) | 240;
+          res[p++] = ((c >> 12) & 63) | 128;
+          res[p++] = ((c >> 6) & 63) | 128;
+          res[p++] = (c & 63) | 128;
+        } else {
+          res[p++] = (c >> 12) | 224;
+          res[p++] = ((c >> 6) & 63) | 128;
+          res[p++] = (c & 63) | 128;
+        }
+      }
+    } else if (enc === 'hex') {
+      msg = msg.replace(/[^a-z0-9]+/ig, '');
+      if (msg.length % 2 !== 0)
+        msg = '0' + msg;
+      for (i = 0; i < msg.length; i += 2)
+        res.push(parseInt(msg[i] + msg[i + 1], 16));
+    }
+  } else {
+    for (i = 0; i < msg.length; i++)
+      res[i] = msg[i] | 0;
+  }
+  return res;
+}
+exports.toArray = toArray;
+
+function toHex(msg) {
+  var res = '';
+  for (var i = 0; i < msg.length; i++)
+    res += zero2(msg[i].toString(16));
+  return res;
+}
+exports.toHex = toHex;
+
+function htonl(w) {
+  var res = (w >>> 24) |
+            ((w >>> 8) & 0xff00) |
+            ((w << 8) & 0xff0000) |
+            ((w & 0xff) << 24);
+  return res >>> 0;
+}
+exports.htonl = htonl;
+
+function toHex32(msg, endian) {
+  var res = '';
+  for (var i = 0; i < msg.length; i++) {
+    var w = msg[i];
+    if (endian === 'little')
+      w = htonl(w);
+    res += zero8(w.toString(16));
+  }
+  return res;
+}
+exports.toHex32 = toHex32;
+
+function zero2(word) {
+  if (word.length === 1)
+    return '0' + word;
+  else
+    return word;
+}
+exports.zero2 = zero2;
+
+function zero8(word) {
+  if (word.length === 7)
+    return '0' + word;
+  else if (word.length === 6)
+    return '00' + word;
+  else if (word.length === 5)
+    return '000' + word;
+  else if (word.length === 4)
+    return '0000' + word;
+  else if (word.length === 3)
+    return '00000' + word;
+  else if (word.length === 2)
+    return '000000' + word;
+  else if (word.length === 1)
+    return '0000000' + word;
+  else
+    return word;
+}
+exports.zero8 = zero8;
+
+function join32(msg, start, end, endian) {
+  var len = end - start;
+  assert(len % 4 === 0);
+  var res = new Array(len / 4);
+  for (var i = 0, k = start; i < res.length; i++, k += 4) {
+    var w;
+    if (endian === 'big')
+      w = (msg[k] << 24) | (msg[k + 1] << 16) | (msg[k + 2] << 8) | msg[k + 3];
+    else
+      w = (msg[k + 3] << 24) | (msg[k + 2] << 16) | (msg[k + 1] << 8) | msg[k];
+    res[i] = w >>> 0;
+  }
+  return res;
+}
+exports.join32 = join32;
+
+function split32(msg, endian) {
+  var res = new Array(msg.length * 4);
+  for (var i = 0, k = 0; i < msg.length; i++, k += 4) {
+    var m = msg[i];
+    if (endian === 'big') {
+      res[k] = m >>> 24;
+      res[k + 1] = (m >>> 16) & 0xff;
+      res[k + 2] = (m >>> 8) & 0xff;
+      res[k + 3] = m & 0xff;
+    } else {
+      res[k + 3] = m >>> 24;
+      res[k + 2] = (m >>> 16) & 0xff;
+      res[k + 1] = (m >>> 8) & 0xff;
+      res[k] = m & 0xff;
+    }
+  }
+  return res;
+}
+exports.split32 = split32;
+
+function rotr32(w, b) {
+  return (w >>> b) | (w << (32 - b));
+}
+exports.rotr32 = rotr32;
+
+function rotl32(w, b) {
+  return (w << b) | (w >>> (32 - b));
+}
+exports.rotl32 = rotl32;
+
+function sum32(a, b) {
+  return (a + b) >>> 0;
+}
+exports.sum32 = sum32;
+
+function sum32_3(a, b, c) {
+  return (a + b + c) >>> 0;
+}
+exports.sum32_3 = sum32_3;
+
+function sum32_4(a, b, c, d) {
+  return (a + b + c + d) >>> 0;
+}
+exports.sum32_4 = sum32_4;
+
+function sum32_5(a, b, c, d, e) {
+  return (a + b + c + d + e) >>> 0;
+}
+exports.sum32_5 = sum32_5;
+
+function sum64(buf, pos, ah, al) {
+  var bh = buf[pos];
+  var bl = buf[pos + 1];
+
+  var lo = (al + bl) >>> 0;
+  var hi = (lo < al ? 1 : 0) + ah + bh;
+  buf[pos] = hi >>> 0;
+  buf[pos + 1] = lo;
+}
+exports.sum64 = sum64;
+
+function sum64_hi(ah, al, bh, bl) {
+  var lo = (al + bl) >>> 0;
+  var hi = (lo < al ? 1 : 0) + ah + bh;
+  return hi >>> 0;
+}
+exports.sum64_hi = sum64_hi;
+
+function sum64_lo(ah, al, bh, bl) {
+  var lo = al + bl;
+  return lo >>> 0;
+}
+exports.sum64_lo = sum64_lo;
+
+function sum64_4_hi(ah, al, bh, bl, ch, cl, dh, dl) {
+  var carry = 0;
+  var lo = al;
+  lo = (lo + bl) >>> 0;
+  carry += lo < al ? 1 : 0;
+  lo = (lo + cl) >>> 0;
+  carry += lo < cl ? 1 : 0;
+  lo = (lo + dl) >>> 0;
+  carry += lo < dl ? 1 : 0;
+
+  var hi = ah + bh + ch + dh + carry;
+  return hi >>> 0;
+}
+exports.sum64_4_hi = sum64_4_hi;
+
+function sum64_4_lo(ah, al, bh, bl, ch, cl, dh, dl) {
+  var lo = al + bl + cl + dl;
+  return lo >>> 0;
+}
+exports.sum64_4_lo = sum64_4_lo;
+
+function sum64_5_hi(ah, al, bh, bl, ch, cl, dh, dl, eh, el) {
+  var carry = 0;
+  var lo = al;
+  lo = (lo + bl) >>> 0;
+  carry += lo < al ? 1 : 0;
+  lo = (lo + cl) >>> 0;
+  carry += lo < cl ? 1 : 0;
+  lo = (lo + dl) >>> 0;
+  carry += lo < dl ? 1 : 0;
+  lo = (lo + el) >>> 0;
+  carry += lo < el ? 1 : 0;
+
+  var hi = ah + bh + ch + dh + eh + carry;
+  return hi >>> 0;
+}
+exports.sum64_5_hi = sum64_5_hi;
+
+function sum64_5_lo(ah, al, bh, bl, ch, cl, dh, dl, eh, el) {
+  var lo = al + bl + cl + dl + el;
+
+  return lo >>> 0;
+}
+exports.sum64_5_lo = sum64_5_lo;
+
+function rotr64_hi(ah, al, num) {
+  var r = (al << (32 - num)) | (ah >>> num);
+  return r >>> 0;
+}
+exports.rotr64_hi = rotr64_hi;
+
+function rotr64_lo(ah, al, num) {
+  var r = (ah << (32 - num)) | (al >>> num);
+  return r >>> 0;
+}
+exports.rotr64_lo = rotr64_lo;
+
+function shr64_hi(ah, al, num) {
+  return ah >>> num;
+}
+exports.shr64_hi = shr64_hi;
+
+function shr64_lo(ah, al, num) {
+  var r = (ah << (32 - num)) | (al >>> num);
+  return r >>> 0;
+}
+exports.shr64_lo = shr64_lo;
+
+},
+"hmac":function(module,exports,require){
+'use strict';
+
+var utils = require("utils");
+var assert = require("minimalistic-assert");
+
+function Hmac(hash, key, enc) {
+  if (!(this instanceof Hmac))
+    return new Hmac(hash, key, enc);
+  this.Hash = hash;
+  this.blockSize = hash.blockSize / 8;
+  this.outSize = hash.outSize / 8;
+  this.inner = null;
+  this.outer = null;
+
+  this._init(utils.toArray(key, enc));
+}
+module.exports = Hmac;
+
+Hmac.prototype._init = function init(key) {
+  // Shorten key, if needed
+  if (key.length > this.blockSize)
+    key = new this.Hash().update(key).digest();
+  assert(key.length <= this.blockSize);
+
+  // Add padding to key
+  for (var i = key.length; i < this.blockSize; i++)
+    key.push(0);
+
+  for (i = 0; i < key.length; i++)
+    key[i] ^= 0x36;
+  this.inner = new this.Hash().update(key);
+
+  // 0x36 ^ 0x5c = 0x6a
+  for (i = 0; i < key.length; i++)
+    key[i] ^= 0x6a;
+  this.outer = new this.Hash().update(key);
+};
+
+Hmac.prototype.update = function update(msg, enc) {
+  this.inner.update(msg, enc);
+  return this;
+};
+
+Hmac.prototype.digest = function digest(enc) {
+  this.outer.update(this.inner.digest());
+  return this.outer.digest(enc);
+};
+
+},
+"inherits":function(module,exports,require){
+if (typeof Object.create === 'function') {
+  // implementation from standard node.js 'util' module
+  module.exports = function inherits(ctor, superCtor) {
+    if (superCtor) {
+      ctor.super_ = superCtor
+      ctor.prototype = Object.create(superCtor.prototype, {
+        constructor: {
+          value: ctor,
+          enumerable: false,
+          writable: true,
+          configurable: true
+        }
+      })
+    }
+  };
+} else {
+  // old school shim for old browsers
+  module.exports = function inherits(ctor, superCtor) {
+    if (superCtor) {
+      ctor.super_ = superCtor
+      var TempCtor = function () {}
+      TempCtor.prototype = superCtor.prototype
+      ctor.prototype = new TempCtor()
+      ctor.prototype.constructor = ctor
+    }
+  }
+}
+
+},
+"minimalistic-assert":function(module,exports,require){
+module.exports = assert;
+
+function assert(val, msg) {
+  if (!val)
+    throw new Error(msg || 'Assertion failed');
+}
+
+assert.equal = function assertEqual(l, r, msg) {
+  if (l != r)
+    throw new Error(msg || ('Assertion failed: ' + l + ' != ' + r));
+};
+
+}
+ };
+ const cache = {};
+ function require(name) {
+    if (!cache[name]) {
+       const mod = {exports:{}};
+       factories[name](mod, mod.exports, require);
+       cache[name] = mod.exports;
+    }
+    return cache[name];
+ }
+ const Hmac = require('hmac'), Sha256 = require('sha/256');
+ return (key, bytes) => new Hmac(Sha256,key).update(bytes).digest();
+})();
+async function portablePasswordHash(password, salt) {
+ const encoder = new TextEncoder();
+ const keyBytes = Array.from(encoder.encode(password));
+ let block = localHmac(keyBytes, [...encoder.encode(salt), 0, 0, 0, 1]);
+ const result = block.slice();
+ for (let round = 1; round < 120000; round++) {
+    block = localHmac(keyBytes, block);
+    for (let i = 0; i < result.length; i++) result[i] ^= block[i];
+    if (round % 2048 === 0) await new Promise(resolve => setTimeout(resolve,0));
+ }
+ return result.map(byte => byte.toString(16).padStart(2,'0')).join('');
+}
+
+async function passwordHash(p,s){if(!crypto.subtle)return portablePasswordHash(p,s);const enc=new TextEncoder(), k=await crypto.subtle.importKey('raw',enc.encode(p),'PBKDF2',false,['deriveBits']), bits=await crypto.subtle.deriveBits({name:'PBKDF2',salt:enc.encode(s),iterations:120000,hash:'SHA-256'},k,256);return Array.from(new Uint8Array(bits),x=>x.toString(16).padStart(2,'0')).join('')}
+function bookForm(b=null,prefill=''){if(!user()){auth();return}if(b&&!owner(b))return;let v=b||{title:prefill,type:'sale',price:'',condition:'good',term:'',status:'available'};openModal(b?L('تعديل الكتاب','Edit book'):L('أضف كتابًا جديدًا','Add a new book'),`<form id="bookForm" class="formgrid">${field('title','اسم الكتاب','Book title',inp('title',v.title,'text','required maxlength="120"'))}${field('author','المؤلف','Author',inp('author',v.author,'text','required maxlength="100"'))}${field('type','نوع العرض','Offer type',sel('type',types,v.type))}${field('price','السعر بالريال','Price in SAR',inp('price',v.price,'number','min="0" max="100000" step="0.01"'))}${field('condition','حالة الكتاب','Condition',sel('condition',conditions,v.condition))}${field('city','المدينة','City',inp('city',v.city,'text','required maxlength="60"'))}${field('grade','الصف الدراسي','Grade',inp('grade',v.grade,'text','maxlength="60"'))}${field('term','الفصل الدراسي','Term',sel('term',terms,v.term,true))}${field('subject','المادة / التخصص','Subject / major',inp('subject',v.subject,'text','maxlength="80"'))}${field('college','الجامعة أو الكلية','University or college',inp('college',v.college,'text','maxlength="100"'),true)}${field('description','وصف الكتاب / الكتاب المطلوب للتبادل','Description / wanted exchange',`<textarea id="f_description" name="description" maxlength="700">${esc(v.description)}</textarea>`,true)}${field('image','رابط الغلاف (اختياري)','Cover URL (optional)',inp('image',v.image?.startsWith('http')?v.image:'','url','maxlength="1500"'),true)}${field('upload','رفع صورة من الجهاز','Upload image',`<input id="f_upload" type="file" accept="image/png,image/jpeg,image/webp,image/gif"><span class="muted">${L('اختياري • تُضغط الصورة للحفظ المحلي','Optional • Image is compressed for local storage')}</span>`,true)}${b?`<div class="full">${field('status','حالة العرض','Listing status',sel('status',Object.fromEntries(['available',...(b.status==='reserved'?['reserved']:[]),b.type==='sale'?'sold':b.type==='exchange'?'exchanged':'donated'].map(k=>[k,statuses[k]])),b.status))}</div>`:''}${submit(L('حفظ الكتاب','Save book'))}</form>`);let f=$('bookForm');bindSelect(f,v);let price=()=>{let sale=f.elements.type.value==='sale';f.elements.price.disabled=!sale;f.elements.price.required=sale;f.elements.price.closest('div').hidden=!sale};f.elements.type.onchange=price;price();f.onsubmit=async e=>{e.preventDefault();let d=Object.fromEntries(new FormData(f)), upload=$('f_upload').files[0], button=f.querySelector('button');if(!d.title.trim()||!d.author.trim()||!d.city.trim())return;button.disabled=true;try{let image=d.image.trim()||((b?.image||'').startsWith('data:')?b.image:'');if(upload)image=await compress(upload);if(image&&!/^(https?:\/\/|data:image\/(png|jpeg|webp|gif);base64,)/i.test(image))throw Error(L('رابط صورة غير صالح','Invalid image URL'));let type=d.type, status=d.status||'available';if(done({status})&&!['sold','exchanged','donated'].includes(status))status='available';if(status==='sold'&&type!=='sale'||status==='exchanged'&&type!=='exchange'||status==='donated'&&type!=='donate')status='available';let data={...b,...d,id:b?.id||uid(),title:d.title.trim(),author:d.author.trim(),city:d.city.trim(),price:type==='sale'?Number(d.price):0,image,status,created:b?.created||now(),seller:user().name,sellerEmail:user().email,phone:user().phone,demo:false};if(status==='available')delete data.reservedBy;if(mutate(()=>{if(b)db.books[db.books.indexOf(b)]=data;else db.books.unshift(data);if(data.status==='available')db.requests.filter(r=>r.email!==data.sellerEmail&&match(data,r.title)).forEach(r=>notify(r.email,`توفر كتاب مطابق لطلبك: ${data.title}`,`A requested book is available: ${data.title}`,data.id));if(b?.reservedBy&&status!==b.status)notify(b.reservedBy,`تغيرت حالة الكتاب: ${data.title}`,`Book status changed: ${data.title}`,data.id)})){closeModal();refresh();toast(L('تم حفظ الكتاب','Book saved'))}}catch(err){toast(err.message||L('تعذر حفظ الصورة','Image could not be saved'))}finally{button.disabled=false}}}
+function compress(file){return new Promise((resolve,reject)=>{if(file.size>15*1024*1024)return reject(Error(L('الصورة كبيرة جدًا (15MB كحد أقصى)','Image too large (15MB maximum)')));let image=new Image(),url=URL.createObjectURL(file);image.onload=()=>{try{let scale=Math.min(1,800/Math.max(image.width,image.height)), c=document.createElement('canvas');c.width=Math.round(image.width*scale);c.height=Math.round(image.height*scale);let ctx=c.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,c.width,c.height);ctx.drawImage(image,0,0,c.width,c.height);resolve(c.toDataURL('image/jpeg',.76))}catch(e){reject(e)}finally{URL.revokeObjectURL(url)}};image.onerror=()=>{URL.revokeObjectURL(url);reject(Error(L('تعذر قراءة الصورة','Unable to read image')))};image.src=url})}
+function detail(b){if(!b)return;let u=user(), mine=owner(b), info=[['المؤلف','Author',b.author],['المدينة','City',b.city],['حالة الكتاب','Condition',label(conditions,b.condition)],['الصف','Grade',b.grade],['الفصل','Term',b.term&&label(terms,b.term)],['المادة','Subject',b.subject],['الجامعة','University',b.college],['الناشر','Seller',b.seller],['حالة العرض','Status',label(statuses,b.status)]];openModal(b.title,cover(b,'cover detailcover')+`<div class="inline"><span class="badge ${esc(b.type)}">${esc(label(types,b.type))}</span><strong class="price">${esc(money(b))}</strong><span class="stars">${esc(rating(b.sellerEmail))}</span></div><p>${esc(b.description||L('لا يوجد وصف إضافي','No additional description'))}</p><p class="stars">${esc(bookRating(b.id))}</p><div class="subgrid">${info.filter(x=>x[2]).map(([a,e,v])=>`<div><span class="muted">${L(a,e)}</span><br><strong>${esc(v)}</strong></div>`).join('')}</div>${b.demo?notice('كتاب تجريبي لعرض الواجهة، لا يمثل إعلانًا حقيقيًا.','Sample listing, not a real offer.'):''}<div class="inline" style="margin-top:18px">${btn(favorites().includes(String(b.id))?L('♥ إزالة من المفضلة','♥ Remove favorite'):L('♡ المفضلة','♡ Favorite'),'favoriteDetail',b.id)}${mine?btn(L('تعديل','Edit'),'edit',b.id)+btn(L('حذف','Delete'),'delete',b.id,'btn small danger'):(!done(b)?whatsappButton(b):'')+(!done(b)&&!b.demo?btn(L('رسالة','Message'),'message',b.id):'')+(b.status==='available'&&!b.demo?btn(L('حجز الكتاب','Reserve'),'reserve',b.id,'btn primary small'):'')+(b.status==='reserved'&&b.reservedBy===u?.email?btn(L('إلغاء الحجز','Cancel reservation'),'cancelReserve',b.id):'')+btn(L('تقييم البائع','Rate seller'),'rate',b.id)+btn(L('تقييم الكتاب','Rate book'),'rateBook',b.id)+btn(L('إبلاغ','Report'),'report',b.id)}</div>`)}
+function requestForm(){need(()=>{openModal(L('طلب كتاب غير متوفر','Request a wanted book'),`<form id="reqForm" class="stack">${field('title','اسم الكتاب أو المادة','Book title or subject',inp('title','','text','required maxlength="120"'))}${field('city','المدينة','City',inp('city','','text','maxlength="60"'))}${field('notes','ملاحظات','Notes','<textarea id="f_notes" name="notes" maxlength="500"></textarea>')}${submit(L('نشر الطلب','Post request'))}</form>`);$('reqForm').onsubmit=e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.currentTarget));if(!d.title.trim())return;if(mutate(()=>db.requests.push({...d,title:d.title.trim(),id:uid(),email:user().email,name:user().name,created:now()}))){closeModal();refresh();toast(L('تم نشر الطلب','Request posted'))}}})}
+function message(to,book=''){need(()=>{if(to===user().email)return;if(!db.users.some(u=>u.email===to&&!u.blocked)){toast(L('المراسلة متاحة بين الحسابات المحلية المسجلة فقط.','Messages are only available between registered local accounts.'));return}openModal(L('إرسال رسالة','Send message'),notice('رسالة داخل هذا المتصفح فقط.','Message within this browser only.')+`<form id="msgForm" class="stack"><div class="muted">${esc(to)}</div><textarea name="text" maxlength="1000" required>${esc(book?L('مرحبًا، أنا مهتم بكتاب '+book,'Hello, I am interested in '+book):'')}</textarea>${submit(L('إرسال','Send'))}</form>`);$('msgForm').onsubmit=e=>{e.preventDefault();let text=e.currentTarget.elements.text.value.trim();if(!text)return;if(mutate(()=>{db.messages.push({id:uid(),from:user().email,to,text,created:now()});notify(to,'رسالة جديدة','New message')})){closeModal();refresh();toast(L('تم حفظ الرسالة محليًا','Message saved locally'))}}})}
+function formAction(b,kind){need(()=>{if(owner(b))return;let isRate=kind==='rate'||kind==='rateBook', isBook=kind==='rateBook';openModal(isRate?(isBook?L('تقييم الكتاب','Rate book'):L('تقييم البائع','Rate seller')):L('الإبلاغ عن إعلان','Report listing'),`<form id="actForm" class="stack">${isRate?field('score','التقييم','Rating',sel('score',{'5':'★★★★★','4':'★★★★','3':'★★★','2':'★★','1':'★'})):''}${field('text',isRate?'تعليق (اختياري)':'سبب البلاغ',isRate?'Comment (optional)':'Report reason',`<textarea id="f_text" name="text" maxlength="500" ${isRate?'':'required'}></textarea>`)}${submit(L('إرسال','Submit'))}</form>`);$('actForm').onsubmit=e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.currentTarget));if(!isRate&&!d.text.trim())return;if(mutate(()=>{if(isRate){db.ratings=db.ratings.filter(r=>!((isBook?r.bookRating===String(b.id):r.seller===b.sellerEmail)&&r.from===user().email));db.ratings.push({...isBook?{bookRating:String(b.id)}:{seller:b.sellerEmail},from:user().email,score:Number(d.score),comment:d.text,created:now()})}else db.reports.push({id:uid(),book:String(b.id),from:user().email,reason:d.text,created:now(),resolved:false})})){closeModal();refresh();toast(L('تم الحفظ','Saved'))}}})}
+function assistant(){openModal(L('مساعد البحث','Search assistant'),notice('ابحث بكلمات من عنوان الكتاب أو اسم المؤلف أو المادة.','Search by title, author or subject.')+`<form id="helpForm" class="stack"><label>${L('ما نوع الكتاب الذي تبحث عنه؟','What kind of book are you looking for?')}</label><input name="q" required placeholder="${L('مثال: رياضيات أو باولو كويلو','Example: mathematics or Paulo Coelho')}">${submit(L('اقترح كتبًا','Find books'))}</form><div id="helpResults"></div>`);$('helpForm').onsubmit=e=>{e.preventDefault();let q=e.currentTarget.elements.q.value.trim(), tokens=norm(q).split(/\s+/).filter(w=>!['اريد','ابي','ابغى','كتاب','عن','في','a','book','about','want','looking','for'].includes(w)), results=db.books.filter(b=>b.status==='available'&&tokens.length&&tokens.some(w=>match(b,w)));$('helpResults').innerHTML=results.length?results.map(b=>`<div class="rowitem">${esc(b.title)} ${btn(L('عرض','View'),'detail',b.id)}</div>`).join(''):`<p>${L('لا توجد نتائج. يمكنك نشر طلب للكتاب.','No results. You can request the book.')}</p>${btn(L('اطلب كتابًا','Request a book'),'request')}`}}
+function editProfile(){let u=user();if(!u)return;openModal(L('تعديل الحساب','Edit profile'),`<form id="profileForm" class="stack">${field('name','الاسم','Name',inp('name',u.name,'text','required maxlength="60"'))}${field('phone','واتساب','WhatsApp',inp('phone',u.phone,'tel','pattern="[+0-9 ]{9,18}"'))}${submit(L('حفظ','Save'))}</form>`);$('profileForm').onsubmit=e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.currentTarget));if(!d.name.trim())return;if(mutate(()=>{u.name=d.name.trim();u.phone=d.phone.replace(/\D/g,'');db.books.filter(owner).forEach(b=>{b.seller=u.name;b.phone=u.phone})})){closeModal();refresh();toast(L('تم حفظ الحساب','Profile saved'))}}}
+function certificate(){let u=user(), count=db.books.filter(b=>owner(b)&&b.status==='donated').length;if(!count){toast(L('تتوفر شهادة الشكر بعد إكمال أول تبرع.','Certificate is available after your first completed donation.'));return}openModal(L('شهادة شكر','Certificate'),`<div class="certificate"><p>منصة كتب مستعملة</p><h2>${L('شهادة شكر وتقدير','Certificate of appreciation')}</h2><p>${L('تتقدم منصة كتب مستعملة بالشكر إلى','Used Books Platform thanks')}</p><h1>${esc(u.name)}</h1><p>${L('لمساهمته في إعادة استخدام الكتب والتبرع بعدد','For helping reuse books and donating')} ${count} ${L('كتاب.','book(s).')}</p><p>${date(now())}</p><small>${L('شهادة تقدير محلية غير رسمية','Unofficial local appreciation certificate')}</small></div><button class="btn primary noprint" style="margin-top:12px" onclick="window.print()">${L('طباعة / حفظ PDF','Print / save PDF')}</button>`)}
+function favorite(b){let k=user()?.email||'guest';mutate(()=>{let a=favorites();db.favorites[k]=a.includes(String(b.id))?a.filter(i=>i!==String(b.id)):[...a,String(b.id)]});refresh()}
+function deleteBook(b){if(!b||!(owner(b)||user()?.admin))return;if(!confirm(L('هل تريد حذف الكتاب؟','Delete this book?')))return;if(mutate(()=>{db.books=db.books.filter(x=>x!==b);for(let k of Object.keys(db.favorites))db.favorites[k]=db.favorites[k].filter(i=>i!==String(b.id));if(b.reservedBy)notify(b.reservedBy,L('أزيل الكتاب المحجوز: ','Reserved book removed: ')+b.title,'Reserved book removed: '+b.title)})){closeModal();refresh();toast(L('تم حذف الكتاب','Book deleted'))}}
+function reserve(b,cancel=false){need(()=>{if(!b||owner(b)||b.demo||cancel&&b.reservedBy!==user().email||!cancel&&b.status!=='available')return;if(!confirm(cancel?L('إلغاء الحجز؟','Cancel reservation?'):L('حجز الكتاب محليًا؟','Reserve this book locally?')))return;if(mutate(()=>{b.status=cancel?'available':'reserved';if(cancel)delete b.reservedBy;else b.reservedBy=user().email;notify(b.sellerEmail,`${cancel?'أُلغي حجز':'حُجز'} كتاب ${b.title}`,`${cancel?'Reservation canceled for':'Reserved'} ${b.title}`,b.id)})){refresh();if($('dialog').open)detail(b);toast(cancel?L('تم إلغاء الحجز','Reservation canceled'):L('تم الحجز محليًا','Reserved locally'))}})}
+$('home').onclick=()=>{show('market');window.scrollTo(0,0)};$('search').oninput=e=>{query=e.target.value;renderMarket()};$('searchBtn').onclick=()=>{query=$('search').value;renderMarket();$('booksHead').scrollIntoView()};$('search').onkeydown=e=>{if(e.key==='Enter')$('searchBtn').click()};$('assistantBtn').onclick=assistant;$('requestBtn').onclick=requestForm;
+document.addEventListener('click',async e=>{let t=e.target.closest('[data-act]');if(!t)return;let {act,id}=t.dataset,b=db.books.find(x=>String(x.id)===id),u=user();switch(act){case'view':closeModal();show(id);window.scrollTo(0,0);break;case'tab':tab=id;renderMarket();break;case'language':lang=lang==='ar'?'en':'ar';db.prefs.lang=lang;save();closeModal();refresh();break;case'theme':db.prefs.dark=!db.prefs.dark;save();refresh();break;case'auth':auth();break;case'register':auth(true);break;case'logout':mutate(()=>db.session=null);closeModal();show('market');break;case'add':need(()=>bookForm());break;case'edit':if(b)bookForm(b);break;case'detail':if(b)detail(b);break;case'favorite':if(b)favorite(b);break;case'favoriteDetail':if(b){favorite(b);detail(b)}break;case'delete':deleteBook(b);break;case'reserve':reserve(b);break;case'cancelReserve':reserve(b,true);break;case'noWhatsApp':alert(L('رقم واتساب غير متاح لهذا الكتاب.','No WhatsApp number is available for this book.'));break;case'request':requestForm();break;case'removeRequest':if(u&&confirm(L('حذف الطلب؟','Delete request?'))&&mutate(()=>db.requests=db.requests.filter(r=>r.id!==id||r.email!==u.email)))refresh();break;case'fulfill':{let r=db.requests.find(x=>x.id===id);if(r)need(()=>bookForm(null,r.title));break}case'message':if(b)message(b.sellerEmail,b.title);break;case'reply':{let m=db.messages.find(x=>x.id===id);if(u&&m&&(m.from===u.email||m.to===u.email))message(m.from===u.email?m.to:m.from);break}case'rate':case'rateBook':case'report':if(b)formAction(b,act);break;case'readNotices':if(u&&mutate(()=>db.notices.filter(n=>n.to===u.email).forEach(n=>n.read=true)))refresh();break;case'editProfile':editProfile();break;case'certificate':certificate();break;case'block':if(u?.admin){let x=db.users.find(y=>y.email===id&&!y.admin);if(x&&mutate(()=>x.blocked=!x.blocked))refresh()}break;case'resolve':if(u?.admin){let r=db.reports.find(x=>x.id===id);if(r&&mutate(()=>r.resolved=true))refresh()}break;}});
+async function restoreLegacyAccounts() {
+    if (read(key, null)) return;
+    const previous = read('raff_users', []);
+    if (!Array.isArray(previous) || !previous.length) return;
+    const accounts = [];
+    for (const entry of previous) {
+        if (!entry?.email || typeof entry.password !== 'string') continue;
+        const salt = Array.from(crypto.getRandomValues(new Uint8Array(16)), byte => byte.toString(16).padStart(2, '0')).join('');
+        accounts.push({email: entry.email, name: entry.name, phone: entry.phone, salt,
+            hash: await passwordHash(entry.password, salt), admin: accounts.length === 0});
+    }
+    const oldEmail = read('raff_currentUser', null)?.email;
+    mutate(() => {
+        db.users = accounts;
+        db.session = accounts.some(account => account.email === oldEmail) ? oldEmail : null;
+    });
+}
+async function startMarketplace() {
+try { await restoreLegacyAccounts(); }
+catch { toast(L('تعذر استعادة الحسابات المحلية السابقة.', 'Could not restore previous local accounts.')); }
+show('market');if(location.hash.startsWith('#book=')){try{let b=db.books.find(x=>String(x.id)===decodeURIComponent(location.hash.slice(6)));if(b)detail(b);else toast(L('هذا الإعلان غير محفوظ في هذا المتصفح.','This listing is not stored in this browser.'))}catch{}}
+}
+startMarketplace();
+</script>
+</body></html>
